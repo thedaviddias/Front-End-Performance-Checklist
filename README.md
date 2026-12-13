@@ -52,6 +52,7 @@ List of the tools you can use to test or monitor your website or application:
 - 🛠 [Website Speed Test | Check Web Performance &raquo; Dotcom-Tools](https://www.dotcom-tools.com/website-speed-test.aspx)
 - 🛠 [Website and Server Uptime Monitoring - Pingdom](https://www.pingdom.com/product/uptime-monitoring/) ([Free Signup Link](https://www.pingdom.com/free))
 - 🛠 [Uptime Robot](https://uptimerobot.com)
+- 🛠 [TrustComponent Monitoring – external uptime and response time](https://www.trustcomponent.com/en/products/monitoring)
 - 🛠 [SpeedCurve: Monitor front-end performance](https://speedcurve.com)
 - 🛠 [PWMetrics - CLI tool and lib to gather performance metrics](https://github.com/paulirish/pwmetrics)
 - 🛠 [Lighthouse - Google](https://developers.google.com/web/tools/lighthouse/#devtools)
