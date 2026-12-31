@@ -118,8 +118,8 @@ packages:
     resolution: {integrity: sha512-bZsjR/iRjl1Nk1UkjGpAzLNfQtzuijhn2g+pbZb98HQ1Gk8vM9hfbxeMBP+M2/UUdwj0RqGG3mlvk2MsAqwvEw==}
     engines: {node: 20 || >=22}
 
-  js-yaml@4.1.0:
-    resolution: {integrity: sha512-wpxZs9NoxZaJESJGIZTyDEaYpl0FKSA+FB9aJiyemKhMwkxQg63h4T1KJgUGHpTqPDNRcmmYLugrRjJlBtWvRA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jsonc-parser@3.3.1:
@@ -326,7 +326,7 @@ snapshots:
     dependencies:
       '@isaacs/cliui': 8.0.2
 
-  js-yaml@4.1.0:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -355,7 +355,7 @@ snapshots:
       get-stdin: 9.0.0
       glob: 11.0.0
       ignore: 6.0.2
-      js-yaml: 4.1.0
+      js-yaml: 4.3.3
       jsonc-parser: 3.3.1
       jsonpointer: 5.0.1
       markdownlint: 0.35.0
